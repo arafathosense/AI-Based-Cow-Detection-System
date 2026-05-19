@@ -4,6 +4,7 @@
 
 Trained on the [OpenCows2020 dataset](https://data.bris.ac.uk/data/dataset/10m32xl88x2b61zlkkgz3fml17) (University of Bristol) 11,779 overhead images of Holstein-Friesian cattle. Detects, tracks, and counts cows crossing a virtual ROI line in real-time CCTV footage.
 
+<img width="1679" height="985" alt="1" src="https://github.com/user-attachments/assets/b6f2d0a0-653c-4f83-bf8e-9eeff62dfc0f" />
 
 ## What It Does
 
